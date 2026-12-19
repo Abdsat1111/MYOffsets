@@ -13,7 +13,7 @@
 
 namespace Offsets {
 
-    inline std::string ClientVersion = "version-43c2aca1168645f1";
+    inline std::string ClientVersion = "version-c1f9d027352b4852";
     namespace AccessoryDescription {
         inline constexpr uintptr_t AssetId   = 0xa8;
         inline constexpr uintptr_t IsLayered = 0xe0;
